@@ -5,7 +5,7 @@ Kortex is a calm, precise research cockpit designed for students, scientists, an
 
 ---
 
-## Key Features  hhh pppp
+## Key Features  hhh
 
 1. **Evidence-First AI & Visible Honesty:**
    - Every claim, summary, method, and limitation is paired with an interactive **Citation Chip** showing paper title, exact page number, and source quote.
